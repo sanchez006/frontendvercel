@@ -1,4 +1,7 @@
 {
+  "buildCommand": "npx ng build --configuration production",
+  "outputDirectory": "dist/inventario/browser",
+  "framework": null,
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
